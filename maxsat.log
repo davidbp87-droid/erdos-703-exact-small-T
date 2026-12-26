@@ -1,0 +1,8 @@
+== 9 2
+n=9 r=2 vars=465 free=11 edges=34776
+T(9,2)=140 cost=336 time=80.0
+== 9 3
+n=9 r=3 vars=381 free=47 edges=25284
+T(9,3)=120 cost=308 time=137.9
+== 10 2
+n=10 r=2 vars=967 free=12 edges=136125
